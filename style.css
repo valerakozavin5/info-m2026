@@ -1,0 +1,39 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  padding-top: 56px; /* місце під фіксоване меню */
+}
+
+.hero {
+  min-height: 90vh;
+  background: linear-gradient(135deg, #0f2027, #203a43 45%, #6a11cb);
+}
+
+.letter-spacing {
+  letter-spacing: 0.3em;
+  opacity: 0.8;
+}
+
+.amp {
+  color: #c9a7ff;
+}
+
+.portrait {
+  max-height: 380px;
+  object-fit: cover;
+  background: #ddd;
+}
+
+section[id] {
+  scroll-margin-top: 70px;
+}
+
+.card {
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
